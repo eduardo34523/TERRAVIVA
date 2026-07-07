@@ -1,0 +1,2798 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Terra Viva | Comunidade Rural</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+
+html{
+scroll-behavior:smooth;
+}
+
+
+body{
+
+font-family:'Poppins',sans-serif;
+background:#f6f8f3;
+color:#222;
+overflow-x:hidden;
+
+}
+
+
+.container{
+
+width:90%;
+max-width:1300px;
+margin:auto;
+
+}
+
+
+
+/* =====================
+HEADER
+===================== */
+
+
+header{
+
+position:fixed;
+top:0;
+left:0;
+width:100%;
+z-index:1000;
+
+background:rgba(20,45,20,.35);
+backdrop-filter:blur(15px);
+
+border-bottom:1px solid rgba(255,255,255,.15);
+
+}
+
+
+header .container{
+
+display:flex;
+align-items:center;
+justify-content:space-between;
+
+padding:20px 0;
+
+}
+
+
+
+.logo{
+
+display:flex;
+align-items:center;
+gap:12px;
+color:white;
+
+}
+
+
+
+.logo i{
+
+font-size:35px;
+color:#8bd450;
+
+}
+
+
+
+.logo h2{
+
+font-size:30px;
+
+}
+
+
+
+nav ul{
+
+display:flex;
+gap:30px;
+list-style:none;
+
+}
+
+
+
+nav a{
+
+text-decoration:none;
+color:white;
+font-weight:500;
+transition:.3s;
+
+}
+
+
+
+nav a:hover{
+
+color:#8bd450;
+
+}
+
+
+
+.btn-header{
+
+text-decoration:none;
+
+background:#6da83c;
+
+color:white;
+
+padding:14px 28px;
+
+border-radius:50px;
+
+font-weight:600;
+
+transition:.3s;
+
+}
+
+
+
+.btn-header:hover{
+
+background:#55862e;
+
+transform:translateY(-3px);
+
+}
+
+
+
+/* =====================
+HERO
+===================== */
+
+
+.hero{
+
+height:100vh;
+
+background:
+
+linear-gradient(
+90deg,
+rgba(0,0,0,.75),
+rgba(0,0,0,.35)
+),
+
+url("https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1800&q=80");
+
+background-size:cover;
+
+background-position:center;
+
+display:flex;
+
+align-items:center;
+
+}
+
+
+
+.hero-content{
+
+max-width:850px;
+
+color:white;
+
+}
+
+
+
+.tag{
+
+display:inline-block;
+
+background:#8bd450;
+
+color:#173d0d;
+
+padding:10px 22px;
+
+border-radius:50px;
+
+font-weight:700;
+
+margin-bottom:25px;
+
+}
+
+
+
+.hero h1{
+
+font-size:75px;
+
+line-height:1.1;
+
+margin-bottom:25px;
+
+font-weight:800;
+
+}
+
+
+
+.hero p{
+
+font-size:22px;
+
+line-height:1.8;
+
+max-width:750px;
+
+margin-bottom:40px;
+
+}
+
+
+
+.buttons{
+
+display:flex;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+}
+
+
+
+.btn{
+
+background:#6da83c;
+
+color:white;
+
+text-decoration:none;
+
+padding:18px 40px;
+
+border-radius:50px;
+
+font-weight:600;
+
+transition:.3s;
+
+}
+
+
+
+.btn:hover{
+
+transform:translateY(-5px);
+
+background:#55862e;
+
+}
+
+
+
+.btn-outline{
+
+border:2px solid white;
+
+color:white;
+
+text-decoration:none;
+
+padding:18px 40px;
+
+border-radius:50px;
+
+font-weight:600;
+
+transition:.3s;
+
+}
+
+
+
+.btn-outline:hover{
+
+background:white;
+
+color:#222;
+
+}
+
+
+
+/* =====================
+RESPONSIVO
+===================== */
+
+
+@media(max-width:900px){
+
+
+nav{
+
+display:none;
+
+}
+
+
+.btn-header{
+
+display:none;
+
+}
+
+
+
+.hero{
+
+text-align:center;
+
+}
+
+
+
+.hero h1{
+
+font-size:45px;
+
+}
+
+
+
+.hero p{
+
+font-size:18px;
+
+}
+
+
+
+.buttons{
+
+justify-content:center;
+
+}
+
+
+}
+
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+
+<header>
+
+
+<div class="container">
+
+
+<div class="logo">
+
+<i class="fa-solid fa-seedling"></i>
+
+<h2>Terra Viva</h2>
+
+</div>
+
+
+
+<nav>
+
+<ul>
+
+<li><a href="#inicio">Início</a></li>
+
+<li><a href="#sobre">Sobre</a></li>
+
+<li><a href="#produtos">Produtos</a></li>
+
+<li><a href="#turismo">Turismo</a></li>
+
+<li><a href="#contato">Contato</a></li>
+
+</ul>
+
+</nav>
+
+
+
+<a href="#" class="btn-header">
+
+Área do Morador
+
+</a>
+
+
+</div>
+
+
+</header>
+
+
+
+
+<section class="hero" id="inicio">
+
+
+<div class="container">
+
+
+<div class="hero-content">
+
+
+<span class="tag">
+
+🌱 Agricultura Familiar • Comunidade • Sustentabilidade
+
+</span>
+
+
+
+<h1>
+
+Comunidade Rural Terra Viva
+
+</h1>
+
+
+
+<p>
+
+Um portal digital para valorizar a agricultura familiar, divulgar produtos locais, fortalecer a comunidade e conectar pessoas através do turismo rural.
+
+</p>
+
+
+
+<div class="buttons">
+
+
+<a href="#sobre" class="btn">
+
+Conheça Nossa História
+
+</a>
+
+
+
+<a href="#produtos" class="btn-outline">
+
+Ver Produtos
+
+</a>
+
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+<!-- PARTE 2 CONTINUA AQUI -->
+ <!-- =========================
+SEÇÃO SOBRE A COMUNIDADE
+========================= -->
+
+
+<section class="sobre" id="sobre">
+
+
+<div class="container">
+
+
+<div class="titulo">
+
+
+<span>Quem Somos</span>
+
+
+<h2>A História da Terra Viva</h2>
+
+
+<p>
+
+Uma comunidade que valoriza suas raízes, o trabalho coletivo e a força da agricultura familiar.
+
+</p>
+
+
+</div>
+
+
+
+
+<div class="sobre-grid">
+
+
+
+<div class="sobre-imagem">
+
+
+<img src="https://images.unsplash.com/photo-1592982537447-6f2a6a0f4a3f?auto=format&fit=crop&w=900&q=80" alt="Agricultura familiar">
+
+
+</div>
+
+
+
+<div class="sobre-texto">
+
+
+<h3>
+
+Nossa comunidade, nossa força
+
+</h3>
+
+
+<p>
+
+A Terra Viva nasceu da união de famílias rurais que trabalham juntas para produzir alimentos de qualidade, preservar a natureza e desenvolver novas oportunidades para todos.
+
+</p>
+
+
+
+<p>
+
+Nossa missão é conectar tradição e inovação, mostrando ao mundo a importância da agricultura familiar e da vida no campo.
+
+</p>
+
+
+
+<a href="#" class="btn">
+
+Saiba Mais
+
+</a>
+
+
+</div>
+
+
+
+</div>
+
+
+
+<div class="cards">
+
+
+<div class="card">
+
+
+<i class="fa-solid fa-bullseye"></i>
+
+
+<h3>Missão</h3>
+
+
+<p>
+
+Fortalecer a agricultura familiar e gerar desenvolvimento sustentável para a comunidade.
+
+</p>
+
+
+</div>
+
+
+
+<div class="card">
+
+
+<i class="fa-solid fa-eye"></i>
+
+
+<h3>Visão</h3>
+
+
+<p>
+
+Ser referência regional em produção rural, turismo e organização comunitária.
+
+</p>
+
+
+</div>
+
+
+
+
+<div class="card">
+
+
+<i class="fa-solid fa-heart"></i>
+
+
+<h3>Valores</h3>
+
+
+<p>
+
+União, respeito, sustentabilidade, cooperação e valorização das pessoas.
+
+</p>
+
+
+</div>
+
+
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- =========================
+ESTATÍSTICAS
+========================= -->
+
+
+<section class="numeros">
+
+
+<div class="container">
+
+
+<div class="numero-grid">
+
+
+
+<div class="numero-card">
+
+<i class="fa-solid fa-users"></i>
+
+<h2>150+</h2>
+
+<p>Famílias participantes</p>
+
+</div>
+
+
+
+
+<div class="numero-card">
+
+<i class="fa-solid fa-seedling"></i>
+
+<h2>25+</h2>
+
+<p>Produtos agrícolas</p>
+
+</div>
+
+
+
+
+<div class="numero-card">
+
+<i class="fa-solid fa-leaf"></i>
+
+<h2>100%</h2>
+
+<p>Produção sustentável</p>
+
+</div>
+
+
+
+
+<div class="numero-card">
+
+<i class="fa-solid fa-handshake"></i>
+
+<h2>10+</h2>
+
+<p>Projetos comunitários</p>
+
+</div>
+
+
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<style>
+
+
+/* =========================
+SOBRE
+========================= */
+
+
+.sobre{
+
+padding:110px 0;
+
+background:#ffffff;
+
+}
+
+
+
+.titulo{
+
+text-align:center;
+
+margin-bottom:70px;
+
+}
+
+
+
+.titulo span{
+
+background:#e7f5df;
+
+color:#4b8b25;
+
+padding:8px 20px;
+
+border-radius:30px;
+
+font-weight:600;
+
+}
+
+
+
+.titulo h2{
+
+font-size:48px;
+
+margin:20px 0;
+
+color:#23451c;
+
+}
+
+
+
+.titulo p{
+
+max-width:700px;
+
+margin:auto;
+
+color:#666;
+
+font-size:18px;
+
+}
+
+
+
+.sobre-grid{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:60px;
+
+align-items:center;
+
+}
+
+
+
+.sobre-imagem img{
+
+width:100%;
+
+border-radius:25px;
+
+box-shadow:0 20px 40px rgba(0,0,0,.15);
+
+}
+
+
+
+.sobre-texto h3{
+
+font-size:38px;
+
+color:#315c25;
+
+margin-bottom:20px;
+
+}
+
+
+
+.sobre-texto p{
+
+font-size:17px;
+
+line-height:1.8;
+
+color:#555;
+
+margin-bottom:20px;
+
+}
+
+
+
+
+.cards{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:30px;
+
+margin-top:70px;
+
+}
+
+
+
+.card{
+
+background:#f8faf6;
+
+padding:35px;
+
+border-radius:25px;
+
+text-align:center;
+
+transition:.3s;
+
+}
+
+
+
+.card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 15px 35px rgba(0,0,0,.1);
+
+}
+
+
+
+.card i{
+
+font-size:40px;
+
+color:#6da83c;
+
+margin-bottom:20px;
+
+}
+
+
+
+.card h3{
+
+font-size:25px;
+
+margin-bottom:15px;
+
+color:#23451c;
+
+}
+
+
+
+.card p{
+
+color:#666;
+
+line-height:1.7;
+
+}
+
+
+
+
+
+/* =========================
+NÚMEROS
+========================= */
+
+
+.numeros{
+
+padding:90px 0;
+
+background:
+
+linear-gradient(
+135deg,
+#3f7f2d,
+#7ab84a
+);
+
+color:white;
+
+}
+
+
+
+.numero-grid{
+
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:30px;
+
+text-align:center;
+
+}
+
+
+
+.numero-card i{
+
+font-size:40px;
+
+margin-bottom:15px;
+
+}
+
+
+
+.numero-card h2{
+
+font-size:55px;
+
+}
+
+
+
+.numero-card p{
+
+font-size:18px;
+
+}
+
+
+
+
+@media(max-width:900px){
+
+
+.sobre-grid{
+
+grid-template-columns:1fr;
+
+}
+
+
+
+.cards{
+
+grid-template-columns:1fr;
+
+}
+
+
+
+.numero-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+
+}
+
+
+
+</style>
+
+
+
+<!-- PARTE 3 CONTINUA AQUI -->
+ <!-- =========================
+AGRICULTURA FAMILIAR
+========================= -->
+
+<section class="agricultura" id="produtos">
+
+<div class="container">
+
+
+<div class="titulo">
+
+<span>Nossa Produção</span>
+
+<h2>Agricultura Familiar</h2>
+
+<p>
+Conheça os produtos cultivados pela comunidade e valorize quem produz alimentos de qualidade.
+</p>
+
+</div>
+
+
+
+<div class="produtos-grid">
+
+
+<div class="produto-card">
+
+
+<img src="https://images.unsplash.com/photo-1566385101042-1a0aa0c1268c?auto=format&fit=crop&w=700&q=80">
+
+
+<div class="produto-info">
+
+<h3>Hortaliças Frescas</h3>
+
+<p>
+Verduras e legumes cultivados com cuidado e qualidade.
+</p>
+
+<span>
+R$ 10,00
+</span>
+
+
+<button>
+Adicionar ao carrinho
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+
+<div class="produto-card">
+
+
+<img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=700&q=80">
+
+
+<div class="produto-info">
+
+
+<h3>Mel Artesanal</h3>
+
+<p>
+Mel produzido pelas abelhas da região com sabor natural.
+</p>
+
+<span>
+R$ 20,00
+</span>
+
+
+<button>
+Adicionar ao carrinho
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="produto-card">
+
+
+<img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=700&q=80">
+
+
+<div class="produto-info">
+
+
+<h3>Frutas da Estação</h3>
+
+<p>
+Frutas selecionadas diretamente da produção local.
+</p>
+
+<span>
+R$ 15,00
+</span>
+
+
+<button>
+Adicionar ao carrinho
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="produto-card">
+
+
+<img src="https://images.unsplash.com/photo-1595855759920-86582396756a?auto=format&fit=crop&w=700&q=80">
+
+
+<div class="produto-info">
+
+
+<h3>Ovos Caipiras</h3>
+
+<p>
+Produção natural com qualidade e tradição rural.
+</p>
+
+<span>
+R$ 12,00
+</span>
+
+
+<button>
+Adicionar ao carrinho
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<!-- =========================
+MARKETPLACE
+========================= -->
+
+
+<section class="marketplace">
+
+
+<div class="container">
+
+
+<div class="market-box">
+
+
+<div>
+
+
+<h2>
+
+Compre diretamente da comunidade
+
+</h2>
+
+
+<p>
+
+Faça seu pedido, conheça os produtores e fortaleça a economia local.
+
+</p>
+
+
+</div>
+
+
+<a href="#" class="btn">
+
+Fazer Pedido
+
+</a>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<style>
+
+
+/* =========================
+AGRICULTURA
+========================= */
+
+
+.agricultura{
+
+padding:110px 0;
+
+background:#f7faf4;
+
+}
+
+
+
+.produtos-grid{
+
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:30px;
+
+}
+
+
+
+.produto-card{
+
+background:white;
+
+border-radius:25px;
+
+overflow:hidden;
+
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+transition:.3s;
+
+}
+
+
+
+.produto-card:hover{
+
+transform:translateY(-10px);
+
+}
+
+
+
+.produto-card img{
+
+width:100%;
+
+height:240px;
+
+object-fit:cover;
+
+}
+
+
+
+.produto-info{
+
+padding:25px;
+
+}
+
+
+
+.produto-info h3{
+
+font-size:23px;
+
+color:#285421;
+
+margin-bottom:12px;
+
+}
+
+
+
+.produto-info p{
+
+color:#666;
+
+line-height:1.6;
+
+margin-bottom:20px;
+
+}
+
+
+
+.produto-info span{
+
+display:block;
+
+font-size:24px;
+
+font-weight:700;
+
+color:#5b982f;
+
+margin-bottom:20px;
+
+}
+
+
+
+.produto-info button{
+
+width:100%;
+
+padding:14px;
+
+border:none;
+
+background:#6da83c;
+
+color:white;
+
+border-radius:30px;
+
+font-size:15px;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+
+
+.produto-info button:hover{
+
+background:#4e822b;
+
+}
+
+
+
+
+
+/* =========================
+MARKETPLACE
+========================= */
+
+
+.marketplace{
+
+padding:80px 0;
+
+background:white;
+
+}
+
+
+
+.market-box{
+
+background:
+
+linear-gradient(
+135deg,
+#3f7f2d,
+#7ab84a
+);
+
+border-radius:30px;
+
+padding:50px;
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+gap:30px;
+
+color:white;
+
+}
+
+
+
+.market-box h2{
+
+font-size:38px;
+
+margin-bottom:15px;
+
+}
+
+
+
+.market-box p{
+
+font-size:18px;
+
+}
+
+
+
+
+
+@media(max-width:1100px){
+
+
+.produtos-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+
+}
+
+
+
+@media(max-width:700px){
+
+
+.produtos-grid{
+
+grid-template-columns:1fr;
+
+}
+
+
+
+.market-box{
+
+flex-direction:column;
+
+text-align:center;
+
+}
+
+
+}
+
+
+
+</style>
+
+
+<!-- PARTE 4 CONTINUA AQUI -->
+ <!-- =========================
+TURISMO RURAL
+========================= -->
+
+<section class="turismo" id="turismo">
+
+<div class="container">
+
+
+<div class="titulo">
+
+<span>Experiências</span>
+
+<h2>Turismo Rural</h2>
+
+<p>
+Viva a cultura do campo, conheça nossas paisagens e participe das experiências da comunidade.
+</p>
+
+</div>
+
+
+
+<div class="turismo-grid">
+
+
+
+<div class="experiencia">
+
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80">
+
+<div class="experiencia-texto">
+
+<i class="fa-solid fa-person-hiking"></i>
+
+<h3>Trilhas Naturais</h3>
+
+<p>
+Caminhadas ecológicas para conhecer a fauna, flora e belezas da região.
+</p>
+
+</div>
+
+</div>
+
+
+
+
+
+<div class="experiencia">
+
+<img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=80">
+
+<div class="experiencia-texto">
+
+<i class="fa-solid fa-utensils"></i>
+
+<h3>Gastronomia Rural</h3>
+
+<p>
+Sabores tradicionais preparados com produtos da própria comunidade.
+</p>
+
+</div>
+
+</div>
+
+
+
+
+
+<div class="experiencia">
+
+<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80">
+
+<div class="experiencia-texto">
+
+<i class="fa-solid fa-house"></i>
+
+<h3>Hospedagem</h3>
+
+<p>
+Uma experiência tranquila para quem deseja conhecer a vida no campo.
+</p>
+
+</div>
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- =========================
+PROJETOS SOCIAIS
+========================= -->
+
+
+<section class="projetos">
+
+
+<div class="container">
+
+
+<div class="titulo">
+
+<span>Impacto Social</span>
+
+<h2>Projetos da Comunidade</h2>
+
+<p>
+Iniciativas que fortalecem a educação, sustentabilidade e qualidade de vida.
+</p>
+
+</div>
+
+
+
+
+<div class="projetos-grid">
+
+
+
+<div class="projeto-card">
+
+<i class="fa-solid fa-seedling"></i>
+
+<h3>Horta Comunitária</h3>
+
+<p>
+Produção coletiva de alimentos saudáveis para moradores.
+</p>
+
+</div>
+
+
+
+
+<div class="projeto-card">
+
+<i class="fa-solid fa-recycle"></i>
+
+<h3>Sustentabilidade</h3>
+
+<p>
+Ações de reciclagem e preservação do meio ambiente.
+</p>
+
+</div>
+
+
+
+
+<div class="projeto-card">
+
+<i class="fa-solid fa-graduation-cap"></i>
+
+<h3>Capacitação</h3>
+
+<p>
+Cursos e aprendizado para gerar novas oportunidades.
+</p>
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<style>
+
+
+/* =========================
+TURISMO
+========================= */
+
+
+.turismo{
+
+padding:110px 0;
+
+background:#ffffff;
+
+}
+
+
+
+.turismo-grid{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:30px;
+
+}
+
+
+
+.experiencia{
+
+background:white;
+
+border-radius:25px;
+
+overflow:hidden;
+
+box-shadow:0 12px 30px rgba(0,0,0,.1);
+
+transition:.3s;
+
+}
+
+
+
+.experiencia:hover{
+
+transform:translateY(-10px);
+
+}
+
+
+
+.experiencia img{
+
+width:100%;
+
+height:260px;
+
+object-fit:cover;
+
+}
+
+
+
+.experiencia-texto{
+
+padding:30px;
+
+}
+
+
+
+.experiencia-texto i{
+
+font-size:35px;
+
+color:#6da83c;
+
+margin-bottom:15px;
+
+}
+
+
+
+.experiencia-texto h3{
+
+font-size:25px;
+
+color:#285421;
+
+margin-bottom:12px;
+
+}
+
+
+
+.experiencia-texto p{
+
+color:#666;
+
+line-height:1.7;
+
+}
+
+
+
+
+
+
+/* =========================
+PROJETOS
+========================= */
+
+
+.projetos{
+
+padding:100px 0;
+
+background:#f5f8f2;
+
+}
+
+
+
+.projetos-grid{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:30px;
+
+}
+
+
+
+.projeto-card{
+
+background:white;
+
+padding:40px 30px;
+
+border-radius:25px;
+
+text-align:center;
+
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+transition:.3s;
+
+}
+
+
+
+.projeto-card:hover{
+
+transform:translateY(-8px);
+
+}
+
+
+
+.projeto-card i{
+
+font-size:45px;
+
+color:#6da83c;
+
+margin-bottom:20px;
+
+}
+
+
+
+.projeto-card h3{
+
+font-size:25px;
+
+color:#285421;
+
+margin-bottom:15px;
+
+}
+
+
+
+.projeto-card p{
+
+color:#666;
+
+line-height:1.7;
+
+}
+
+
+
+
+@media(max-width:900px){
+
+
+.turismo-grid,
+
+.projetos-grid{
+
+grid-template-columns:1fr;
+
+}
+
+
+
+}
+
+
+
+</style>
+
+
+<!-- PARTE 5 CONTINUA AQUI -->
+ <!-- =========================
+ÁREA DO MORADOR
+========================= -->
+
+<section class="morador">
+
+<div class="container">
+
+
+<div class="titulo">
+
+<span>Comunidade</span>
+
+<h2>Área do Morador</h2>
+
+<p>
+Um espaço digital para facilitar a comunicação entre os moradores.
+</p>
+
+</div>
+
+
+
+<div class="morador-grid">
+
+
+
+<div class="morador-card">
+
+<i class="fa-solid fa-calendar-days"></i>
+
+<h3>Calendário</h3>
+
+<p>
+Veja reuniões, eventos e atividades da comunidade.
+</p>
+
+</div>
+
+
+
+<div class="morador-card">
+
+<i class="fa-solid fa-bullhorn"></i>
+
+<h3>Avisos</h3>
+
+<p>
+Comunicados importantes para todos os moradores.
+</p>
+
+</div>
+
+
+
+<div class="morador-card">
+
+<i class="fa-solid fa-file-lines"></i>
+
+<h3>Documentos</h3>
+
+<p>
+Acesse informações e arquivos da comunidade.
+</p>
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+
+<!-- =========================
+CONTATO
+========================= -->
+
+<section class="contato" id="contato">
+
+
+<div class="container">
+
+
+<div class="titulo">
+
+<span>Fale Conosco</span>
+
+<h2>Entre em Contato</h2>
+
+<p>
+Quer conhecer a Terra Viva? Envie uma mensagem ou faça seu pedido.
+</p>
+
+</div>
+
+
+
+<div class="contato-grid">
+
+
+
+<div class="contato-info">
+
+
+<h3>
+Conecte-se com a comunidade
+</h3>
+
+
+<p>
+Estamos disponíveis para informações sobre produtos, turismo e projetos.
+</p>
+
+
+
+<div class="contato-item">
+
+<i class="fa-brands fa-whatsapp"></i>
+
+<span>WhatsApp da Comunidade</span>
+
+</div>
+
+
+
+<div class="contato-item">
+
+<i class="fa-solid fa-location-dot"></i>
+
+<span>Zona Rural de Alagoinhas - BA</span>
+
+</div>
+
+
+
+<div class="contato-item">
+
+<i class="fa-solid fa-envelope"></i>
+
+<span>contato@terraviva.com</span>
+
+</div>
+
+
+
+</div>
+
+
+
+
+<form class="formulario">
+
+
+<input type="text" placeholder="Seu nome">
+
+
+<input type="email" placeholder="Seu e-mail">
+
+
+<input type="text" placeholder="Assunto">
+
+
+<textarea placeholder="Sua mensagem"></textarea>
+
+
+<button>
+
+Enviar Mensagem
+
+</button>
+
+
+</form>
+
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<!-- =========================
+RODAPÉ
+========================= -->
+
+
+<footer>
+
+
+<div class="container">
+
+
+<div class="footer-grid">
+
+
+<div>
+
+<h2>
+
+🌱 Terra Viva
+
+</h2>
+
+
+<p>
+
+Conectando pessoas, agricultura familiar e desenvolvimento sustentável.
+
+</p>
+
+
+</div>
+
+
+
+
+<div>
+
+<h3>Links</h3>
+
+<ul>
+
+<li>Início</li>
+
+<li>Sobre</li>
+
+<li>Produtos</li>
+
+<li>Turismo</li>
+
+</ul>
+
+</div>
+
+
+
+
+<div>
+
+<h3>Redes Sociais</h3>
+
+
+<div class="social">
+
+<i class="fa-brands fa-instagram"></i>
+
+<i class="fa-brands fa-facebook"></i>
+
+<i class="fa-brands fa-whatsapp"></i>
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+
+<p class="copyright">
+
+© 2026 Terra Viva - Todos os direitos reservados.
+
+</p>
+
+
+
+</div>
+
+
+</footer>
+
+
+
+
+
+
+<style>
+
+
+/* =========================
+MORADOR
+========================= */
+
+
+.morador{
+
+padding:100px 0;
+
+background:white;
+
+}
+
+
+
+.morador-grid{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:30px;
+
+}
+
+
+
+.morador-card{
+
+padding:40px 30px;
+
+background:#f6f8f3;
+
+border-radius:25px;
+
+text-align:center;
+
+transition:.3s;
+
+}
+
+
+
+.morador-card:hover{
+
+transform:translateY(-8px);
+
+}
+
+
+
+.morador-card i{
+
+font-size:45px;
+
+color:#6da83c;
+
+margin-bottom:20px;
+
+}
+
+
+
+.morador-card h3{
+
+color:#285421;
+
+margin-bottom:15px;
+
+font-size:25px;
+
+}
+
+
+
+.morador-card p{
+
+color:#666;
+
+}
+
+
+
+
+
+/* =========================
+CONTATO
+========================= */
+
+
+.contato{
+
+padding:100px 0;
+
+background:#f5f8f2;
+
+}
+
+
+
+.contato-grid{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:60px;
+
+}
+
+
+
+.contato-info h3{
+
+font-size:35px;
+
+color:#285421;
+
+margin-bottom:20px;
+
+}
+
+
+
+.contato-info p{
+
+color:#666;
+
+line-height:1.8;
+
+margin-bottom:30px;
+
+}
+
+
+
+.contato-item{
+
+display:flex;
+
+align-items:center;
+
+gap:15px;
+
+margin:20px 0;
+
+}
+
+
+
+.contato-item i{
+
+font-size:28px;
+
+color:#6da83c;
+
+}
+
+
+
+
+.formulario{
+
+background:white;
+
+padding:35px;
+
+border-radius:25px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.1);
+
+}
+
+
+
+.formulario input,
+
+.formulario textarea{
+
+width:100%;
+
+padding:15px;
+
+margin-bottom:15px;
+
+border:1px solid #ddd;
+
+border-radius:10px;
+
+font-family:inherit;
+
+}
+
+
+
+.formulario textarea{
+
+height:130px;
+
+resize:none;
+
+}
+
+
+
+.formulario button{
+
+width:100%;
+
+padding:16px;
+
+border:none;
+
+border-radius:40px;
+
+background:#6da83c;
+
+color:white;
+
+font-size:16px;
+
+font-weight:600;
+
+cursor:pointer;
+
+}
+
+
+
+
+/* =========================
+FOOTER
+========================= */
+
+
+footer{
+
+background:#18351a;
+
+color:white;
+
+padding:60px 0 25px;
+
+}
+
+
+
+.footer-grid{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:40px;
+
+}
+
+
+
+footer h2{
+
+margin-bottom:15px;
+
+}
+
+
+
+footer h3{
+
+margin-bottom:20px;
+
+}
+
+
+
+footer ul{
+
+list-style:none;
+
+line-height:2;
+
+opacity:.8;
+
+}
+
+
+
+footer p{
+
+opacity:.8;
+
+}
+
+
+
+.social{
+
+display:flex;
+
+gap:20px;
+
+font-size:30px;
+
+}
+
+
+
+.copyright{
+
+text-align:center;
+
+margin-top:50px;
+
+border-top:1px solid rgba(255,255,255,.2);
+
+padding-top:20px;
+
+}
+
+
+
+@media(max-width:900px){
+
+
+.morador-grid,
+
+.contato-grid,
+
+.footer-grid{
+
+grid-template-columns:1fr;
+
+}
+
+
+}
+
+
+
+</style>
+
+
+<!-- PARTE 6 CONTINUA AQUI -->
+ <!-- =========================
+JAVASCRIPT
+========================= -->
+
+<script>
+
+
+// MENU COM EFEITO AO ROLAR
+
+window.addEventListener("scroll",()=>{
+
+const header = document.querySelector("header");
+
+
+if(window.scrollY > 50){
+
+header.style.background="rgba(20,45,20,.85)";
+
+}else{
+
+header.style.background="rgba(20,45,20,.35)";
+
+}
+
+
+});
+
+
+
+
+
+// ANIMAÇÃO DE ENTRADA DAS SEÇÕES
+
+
+const elementos = document.querySelectorAll(
+".card, .produto-card, .experiencia, .projeto-card, .morador-card, .numero-card"
+);
+
+
+
+const observer = new IntersectionObserver((entries)=>{
+
+
+entries.forEach(entry=>{
+
+
+if(entry.isIntersecting){
+
+
+entry.target.style.opacity="1";
+
+entry.target.style.transform="translateY(0)";
+
+
+}
+
+
+});
+
+
+},{
+
+threshold:0.15
+
+});
+
+
+
+elementos.forEach(el=>{
+
+
+el.style.opacity="0";
+
+el.style.transform="translateY(40px)";
+
+el.style.transition="0.6s";
+
+
+observer.observe(el);
+
+
+});
+
+
+
+
+
+
+
+// CARRINHO SIMPLES
+
+
+const botoes = document.querySelectorAll(".produto-info button");
+
+
+let quantidade = 0;
+
+
+
+botoes.forEach(botao=>{
+
+
+botao.addEventListener("click",()=>{
+
+
+quantidade++;
+
+
+botao.innerHTML="Adicionado ✓";
+
+
+botao.style.background="#3f7f2d";
+
+
+
+setTimeout(()=>{
+
+
+botao.innerHTML="Adicionar ao carrinho";
+
+
+},1500);
+
+
+
+console.log(
+"Produtos adicionados:",
+quantidade
+);
+
+
+
+});
+
+
+});
+
+
+
+
+
+
+// FORMULÁRIO
+
+
+const formulario = document.querySelector(".formulario");
+
+
+
+if(formulario){
+
+
+formulario.addEventListener("submit",(e)=>{
+
+
+e.preventDefault();
+
+
+
+alert(
+"Mensagem enviada com sucesso! A comunidade Terra Viva entrará em contato."
+);
+
+
+
+formulario.reset();
+
+
+
+});
+
+
+}
+
+
+
+
+
+
+
+// ANO AUTOMÁTICO NO RODAPÉ
+
+
+const ano = new Date().getFullYear();
+
+
+const copyright = document.querySelector(".copyright");
+
+
+if(copyright){
+
+
+copyright.innerHTML =
+"© "+ano+" Terra Viva - Todos os direitos reservados.";
+
+
+}
+
+
+
+</script>
+
+
+
+
+
+</body>
+
+</html>
